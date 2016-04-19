@@ -1,9 +1,9 @@
 Thank you for considering contributing. There are many ways you can help.
 
 ## Development
-Feel free to look at the issues list for things to tackle. For now, most core development will be done as part of the [Sketch City Meetup in Houston](http://www.meetup.com/sketchcity/).
+Feel free to look at the [issues list](https://github.com/sketch-city/texasvotes/issues) for things to tackle. For now, most core development will be done as part of the [Sketch City Meetup in Houston](http://www.meetup.com/sketchcity/).
 
-[[Setting up your development environment|Setting Up Your Development Environment]]
+**See also: [[setting up your development environment|Setting Up Your Development Environment]]**
   
 ## UX/UI
 Pitch any useful changes you can think up that could help us make this as accessible and informative as possible.
